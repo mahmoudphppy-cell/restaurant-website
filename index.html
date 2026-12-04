@@ -3,12 +3,90 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>موقع مطعم فاخر</title>
+  <title>مطعم الشرق - أشهى المأكولات</title>
   <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <header><h1>موقع مطعم فاخر</h1><p>موقع ويب كامل لمطعم مع قائمة طعام، حجز، وتواصل</p></header>
-  <main><p>ابدأ من هنا.</p></main>
-  <footer>© 2026 موقع مطعم فاخر</footer>
+  <header>
+  <nav>
+  <div class="logo">مطعم الشرق</div>
+  <ul class="nav-links">
+  <li><a href="#home">الرئيسية</a></li>
+  <li><a href="#menu">قائمة الطعام</a></li>
+  <li><a href="#about">من نحن</a></li>
+  <li><a href="#contact">حجز طاولة</a></li>
+  </ul>
+  </nav>
+  <div class="hero">
+  <h1>أشهى المأكولات الشرقية والغربية</h1>
+  <p>نقدم لكم تجربة طعام لا تُنسى في أجواء عائلية دافئة</p>
+  <a href="#menu" class="btn">تصفح القائمة</a>
+  </div>
+  </header>
+
+  <section id="menu" class="container">
+  <h2>قائمة الطعام</h2>
+  <div class="menu-grid">
+  <div class="menu-item">
+  <h3>مشاوي مشكل</h3>
+  <p>كباب، كفتة، شيش طاووق مع الأرز والسلطات</p>
+  <span class="price">150 ج.م</span>
+  </div>
+  <div class="menu-item">
+  <h3>كبسة لحم</h3>
+  <p>أرز بسمتي مع لحم غنم طازج وبهارات خاصة</p>
+  <span class="price">180 ج.م</span>
+  </div>
+  <div class="menu-item">
+  <h3>مندي دجاج</h3>
+  <p>دجاج متبل مع أرز المندي على الفحم</p>
+  <span class="price">120 ج.م</span>
+  </div>
+  <div class="menu-item">
+  <h3>بيتزا إيطالية</h3>
+  <p>عجينة طازجة مع صلصة الطماطم وجبنة موزاريلا</p>
+  <span class="price">90 ج.م</span>
+  </div>
+  <div class="menu-item">
+  <h3>سلطة سيزر</h3>
+  <p>خس طازج مع دجاج مشوي وخبز محمص وصلصة السيزر</p>
+  <span class="price">60 ج.م</span>
+  </div>
+  <div class="menu-item">
+  <h3>كنافة نابلسية</h3>
+  <p>كنافة بالجبنة محشية بالقشطة ومغطاة بالقطر</p>
+  <span class="price">50 ج.م</span>
+  </div>
+  </div>
+  </section>
+
+  <section id="about" class="bg-light">
+  <div class="container">
+  <h2>من نحن</h2>
+  <p>منذ عام 1990، نقدم لعملائنا أشهى الأطباق الشرقية والغربية بمكونات طازجة يومياً. فريقنا من الطهاة المحترفين يضمن لكم تجربة طعام استثنائية.</p>
+  </div>
+  </section>
+
+  <section id="contact" class="container">
+  <h2>احجز طاولتك الآن</h2>
+  <form class="contact-form">
+  <input type="text" placeholder="الاسم" required>
+  <input type="tel" placeholder="رقم الهاتف" required>
+  <input type="number" placeholder="عدد الأشخاص" min="1" required>
+  <input type="date" required>
+  <textarea placeholder="ملاحظات خاصة" rows="4"></textarea>
+  <button type="submit" class="btn">تأكيد الحجز</button>
+  </form>
+  <div class="info">
+  <p>📍 العنوان: القاهرة، شارع التحرير</p>
+  <p>📞 هاتف: 01000000000</p>
+  <p>⏰ مواعيد العمل: 12 ظهراً - 12 منتصف الليل</p>
+  </div>
+  </section>
+
+  <footer>
+  <p>© 2026 مطعم الشرق - جميع الحقوق محفوظة</p>
+  </footer>
 </body>
 </html>
